@@ -11,6 +11,4 @@ test.describe('Login Scenario of TTA cart', () => {
     test('invalid password', async ({ page }) => {
         await page.goto("https://app.thetestingacademy.com/playwright/");
     });
-
-
 });

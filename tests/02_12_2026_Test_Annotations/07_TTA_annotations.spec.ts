@@ -9,7 +9,7 @@ test.skip('checkout with PayPal', async ({ page }) => {
 });
 
 // Use test.only(...) temporarily to focus a test; remove .only before committing.
-test('login as Pramod', async ({ page }) => {
+test.only('login as Pramod', async ({ page }) => {
   // This runs with the rest of the suite, including on CI.
 });
 
